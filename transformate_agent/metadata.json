@@ -1,0 +1,46 @@
+{
+  "name": "Transformate",
+  "version": "1.0.6",
+  "description": "One click FBDI based data migration in Oracle Fusion Cloud",
+  "component": "agent",
+  "config": {
+    "triggers": [
+      {
+        "name": "input_file_key",
+        "type": "file",
+        "required": true,
+        "description": "File group ID for the uploaded file",
+        "friendly_name": "File Name",
+        "accepts": ".xlsx, .csv"
+      },
+      {
+        "name": "module_name",
+        "type": "dropdown",
+        "required": true,
+        "description": "CustomerImport, POPurchaseOrderImport",
+        "friendly_name": "Module"
+      },
+      {
+        "name": "base_url",
+        "type": "dropdown",
+        "required": true,
+        "description": "DEV:https://fa-eqje-dev7-saasfademo1.ds-fa.oraclepdemos.com, UAT:https://fa-eqje-dev7-saasfademo1.ds-fa.oraclepdemos.com, PROD:https://fa-eqje-dev7-saasfademo1.ds-fa.oraclepdemos.com",
+        "friendly_name": "Instance Base URL"
+      },
+      {
+        "name": "import_param1",
+        "type": "string",
+        "required": false,
+        "description": "Business Unit for bulk import ess parameters",
+        "friendly_name": "Enter Business Unit"
+      },
+      {
+        "name": "import_param2",
+        "type": "string",
+        "required": false,
+        "description": "Buyer Name for POPurchaseOrderImport",
+        "friendly_name": "Buyer Name"
+      }
+    ]
+  }
+}

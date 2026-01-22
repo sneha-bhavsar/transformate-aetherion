@@ -1,0 +1,36 @@
+[tool.poetry]
+name = "transformate-activities"
+version = "0.1.0"
+description = "Temporal activities for running the Transformate Agent — intelligent document transformation and enrichment workflows."
+authors = ["Calfus <cloudops@calfus.com>"]
+
+[tool.poetry.dependencies]
+python = ">=3.12.10,<3.14"
+
+# Core Temporal + Infra
+requests = "^2.31.0"
+uvloop = { version = "^0.20.0", markers = "platform_system != 'Windows'" }
+
+# Data & Processing Stack
+pandas = "^2.3.2"
+numpy = "^2.3.2"
+openpyxl = "^3.1.5"
+xlsxwriter = "3.2.5"
+xlrd = "^2.0.1"
+chardet = "^5.2.0"
+boto3 = "^1.40.25"
+werkzeug = ">=3.1.0"
+google-generativeai = "^0.8.5"
+nbformat = "^5.10.4"
+nbconvert = "^7.16.6"
+
+# SOAP / XML Integration
+zeep = "^4.3.1"
+
+# Testing
+pytest = "^8.4.2"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
